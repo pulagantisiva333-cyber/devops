@@ -1,3 +1,5 @@
+
+
 #!/bin/bash
 #this is my first project
 
@@ -11,4 +13,5 @@ f = h -u
 
 d=u%r
 
+in this i have created a and pushed code to new branch named multiplication
 
